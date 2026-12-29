@@ -4,7 +4,7 @@
 
 ### Hi there <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28px"/> — welcome to my profile
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8A2BE2&center=true&vCenter=true&width=700&lines=Bug+Bounty+Hunter+%7C+Security+Researcher;21+Published+CVEs+Credited;Web+%2B+API+%2B+Android+Security;%2410%2C000+in+Bug+Bounty+Rewards;MSRC+Reporter+%7C+Open+Source+Contributor" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8A2BE2&center=true&vCenter=true&width=700&lines=Bug+Bounty+Hunter+%7C+Security+Researcher;24+Published+CVE+Credits;Web+%2B+API+%2B+Android+Security;%2410%2C000+in+Bug+Bounty+Rewards;MSRC+Reporter+%7C+Open+Source+Contributor" alt="Typing SVG" /></a>
 
 > 💻 *"I don't guess vulnerabilities — I verify them first, then report them."*
 
@@ -25,7 +25,7 @@
 
 - 🔍 **Independent Security Researcher & Bug Bounty Hunter** — hunting since 2024
 - 💰 **$10,000 in total bug bounty rewards** across HackerOne, Bugcrowd, YesWeHack, Intigriti & Meta
-- 🛡️ **21 published CVEs credited** in CVE records — incl. JupyterLab (High 8.5), Astroid (High 8.4), Portainer (High 8.3) & Apache Airflow
+- 🛡️ **24 published CVE credits** (21 credited in CVE records + 3 GHSA-credited) — incl. Forge (node-forge) ×2 (High 7.4), JupyterLab (High 8.5), Astroid (High 8.4), Portainer (High 8.3) & Apache Airflow
 - 🏢 **13 reports submitted to Microsoft MSRC** (.NET, Azure & Identity) — every finding locally reproduced before reporting
 - 📱 Specialising in **Web, API & Android (APK) security** — access control, authentication & server-side flaws
 - 🐙 **Open source:** Reported a Microsoft **OpenVMM** issue on GitHub — fix merged with a regression test
@@ -49,7 +49,7 @@
 
 | Platform | Highlight |
 |---|---|
-| **Published CVEs** | **21 CVEs credited** in CVE records — JupyterLab High 8.5, Astroid High 8.4, Portainer High 8.3, Apache Airflow, Apache Answer & more |
+| **Published CVEs** | **24 CVE credits** (21 in CVE records + 3 GHSA-credited) — Forge ×2 High 7.4, JupyterLab High 8.5, Astroid High 8.4, Portainer High 8.3, Apache Airflow, Apache Answer & more |
 | **Meta Bug Bounty** | $550 awarded — resolved report (Admin Removal Exploit) |
 | **HackerOne** | Valid bugs — Meta (2/2), ABB (3/3), Samsung, Adobe, Audible, Napkin AI |
 | **Bugcrowd** | 21 vulnerabilities · 66 points · **Hall of Fame in 5 programs** — Dell, Verisk, Xfinity Home & more |
@@ -59,10 +59,10 @@
 | **Microsoft MSRC** | 13 vulnerability reports across .NET, Azure & Identity |
 
 <details>
-<summary><b>🛡️ 21 Published CVEs — click to expand</b></summary>
+<summary><b>🛡️ 24 Published CVE Credits — click to expand</b></summary>
 <br/>
 
-*Verified on CVE.org records, 28 December 2026. Every CVE below credits me as finder/reporter in the CVE record itself.*
+*Verified 30 December 2026. The 21 CVEs below credit me as finder/reporter in the CVE record itself; 3 more are GHSA-credited (listed after).*
 
 - **Apache Airflow** — [CVE-2026-101030](https://www.cve.org/CVERecord?id=CVE-2026-101030)
 - **Apache Answer** — [CVE-2026-137361](https://www.cve.org/CVERecord?id=CVE-2026-137361)
@@ -79,7 +79,7 @@
 - **Portainer** (High 8.3) — [CVE-2026-160085](https://www.cve.org/CVERecord?id=CVE-2026-160085)
 - **Cronicle** — [CVE-2026-160944](https://www.cve.org/CVERecord?id=CVE-2026-160944)
 
-*Plus SiYuan [CVE-2026-144211](https://www.cve.org/CVERecord?id=CVE-2026-144211), where I am credited as reporter in the GitHub advisory.*
+*Plus 3 GHSA-credited CVEs, where I am credited in the GitHub advisory: SiYuan [CVE-2026-144211](https://www.cve.org/CVERecord?id=CVE-2026-144211) ([GHSA-4r28-jcfr-r78w](https://github.com/siyuan-note/siyuan/security/advisories/GHSA-4r28-jcfr-r78w), reporter), Forge (node-forge) [CVE-2026-161290](https://www.cve.org/CVERecord?id=CVE-2026-161290) (High 7.4, [GHSA-g43v-85q5-vxpx](https://github.com/digitalbazaar/forge/security/advisories/GHSA-g43v-85q5-vxpx), sole finder, fixed 1.4.5) and [CVE-2026-161320](https://www.cve.org/CVERecord?id=CVE-2026-161320) (High 7.4, [GHSA-4f2g-8g52-xpr2](https://github.com/digitalbazaar/forge/security/advisories/GHSA-4f2g-8g52-xpr2), reporter, fixed 1.4.5).*
 
 </details>
 
