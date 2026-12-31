@@ -25,7 +25,7 @@
 
 - 🔍 **Independent Security Researcher & Bug Bounty Hunter** — hunting since 2024
 - 💰 **$10,000 in total bug bounty rewards** across HackerOne, Bugcrowd, YesWeHack, Intigriti & Meta
-- 🛡️ **26 published CVE credits** (23 credited in CVE records + 3 GHSA-credited) — incl. Ycode (Critical 9.3), Forge (node-forge) ×2 (High 7.4), JupyterLab (High 8.5), Astroid (High 8.4), Portainer (High 8.3) & Apache Airflow
+- 🛡️ **27 published CVE credits** (24 credited in CVE records + 3 GHSA-credited) — incl. Ycode (Critical 9.3), Forge (node-forge) ×2 (High 7.4), JupyterLab (High 8.5), Astroid (High 8.4), Portainer (High 8.3) & Apache Airflow
 - 🏢 **13 reports submitted to Microsoft MSRC** (.NET, Azure & Identity) — every finding locally reproduced before reporting
 - 📱 Specialising in **Web, API & Android (APK) security** — access control, authentication & server-side flaws
 - 🐙 **Open source:** Reported a Microsoft **OpenVMM** issue on GitHub — fix merged with a regression test
@@ -49,7 +49,7 @@
 
 | Platform | Highlight |
 |---|---|
-| **Published CVEs** | **26 CVE credits** (23 in CVE records + 3 GHSA-credited) — Ycode Critical 9.3, Forge ×2 High 7.4, JupyterLab High 8.5, Astroid High 8.4, Portainer High 8.3, Apache Airflow, Apache Answer & more |
+| **Published CVEs** | **27 CVE credits** (24 in CVE records + 3 GHSA-credited) — Ycode Critical 9.3, Forge ×2 High 7.4, JupyterLab High 8.5, Astroid High 8.4, Portainer High 8.3, Apache Airflow, Apache Answer & more |
 | **Meta Bug Bounty** | $550 awarded — resolved report (Admin Removal Exploit) |
 | **HackerOne** | Valid bugs — Meta (2/2), ABB (3/3), Samsung, Adobe, Audible, Napkin AI |
 | **Bugcrowd** | 21 vulnerabilities · 66 points · **Hall of Fame in 5 programs** — Dell, Verisk, Xfinity Home & more |
@@ -59,10 +59,10 @@
 | **Microsoft MSRC** | 13 vulnerability reports across .NET, Azure & Identity |
 
 <details>
-<summary><b>🛡️ 26 Published CVE Credits — click to expand</b></summary>
+<summary><b>🛡️ 27 Published CVE Credits — click to expand</b></summary>
 <br/>
 
-*Verified 31 December 2026. The 23 CVEs below credit me as finder/reporter in the CVE record itself; 3 more are GHSA-credited (listed after).*
+*Verified 31 December 2026. The 24 CVEs below credit me as finder/reporter in the CVE record itself; 3 more are GHSA-credited (listed after).*
 
 - **Apache Airflow** — [CVE-2026-101030](https://www.cve.org/CVERecord?id=CVE-2026-101030)
 - **Apache Answer** — [CVE-2026-137361](https://www.cve.org/CVERecord?id=CVE-2026-137361)
@@ -78,6 +78,7 @@
 - **Astroid Template Framework** (High 8.4) — [CVE-2026-159707](https://www.cve.org/CVERecord?id=CVE-2026-159707) · [GHSA-6qvv-rpf3-qpr9](https://github.com/templaza/astroid-framework/security/advisories/GHSA-6qvv-rpf3-qpr9)
 - **Portainer** (High 8.3) — [CVE-2026-160085](https://www.cve.org/CVERecord?id=CVE-2026-160085)
 - **Cronicle** — [CVE-2026-160944](https://www.cve.org/CVERecord?id=CVE-2026-160944)
+- **pREST** (Medium 6.9) — [CVE-2026-163542](https://www.cve.org/CVERecord?id=CVE-2026-163542) · [GHSA-c469-hr2j-9pf8](https://github.com/prest/prest/security/advisories/GHSA-c469-hr2j-9pf8), missing authorization, co-finder, fixed 2.8.2
 - **Ycode** (Critical 9.3) — [CVE-2026-162585](https://www.cve.org/CVERecord?id=CVE-2026-162585) · [GHSA-2qwf-rq3f-59c5](https://github.com/ycode/ycode/security/advisories/GHSA-2qwf-rq3f-59c5), fixed 1.45.11
 
 *Plus 3 GHSA-credited CVEs, where I am credited in the GitHub advisory: SiYuan [CVE-2026-144211](https://www.cve.org/CVERecord?id=CVE-2026-144211) ([GHSA-4r28-jcfr-r78w](https://github.com/siyuan-note/siyuan/security/advisories/GHSA-4r28-jcfr-r78w), reporter), Forge (node-forge) [CVE-2026-161290](https://www.cve.org/CVERecord?id=CVE-2026-161290) (High 7.4, [GHSA-g43v-85q5-vxpx](https://github.com/digitalbazaar/forge/security/advisories/GHSA-g43v-85q5-vxpx), sole finder, fixed 1.4.5) and [CVE-2026-161320](https://www.cve.org/CVERecord?id=CVE-2026-161320) (High 7.4, [GHSA-4f2g-8g52-xpr2](https://github.com/digitalbazaar/forge/security/advisories/GHSA-4f2g-8g52-xpr2), reporter, fixed 1.4.5).*
