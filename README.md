@@ -4,7 +4,7 @@
 
 ### Hi there <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28px"/> — welcome to my profile
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8A2BE2&center=true&vCenter=true&width=700&lines=Bug+Bounty+Hunter+%7C+Security+Researcher;25+Published+CVE+Credits;Web+%2B+API+%2B+Android+Security;%2410%2C000+in+Bug+Bounty+Rewards;MSRC+Reporter+%7C+Open+Source+Contributor" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8A2BE2&center=true&vCenter=true&width=700&lines=Bug+Bounty+Hunter+%7C+Security+Researcher;26+Published+CVE+Credits;Web+%2B+API+%2B+Android+Security;%2410%2C000+in+Bug+Bounty+Rewards;MSRC+Reporter+%7C+Open+Source+Contributor" alt="Typing SVG" /></a>
 
 > 💻 *"I don't guess vulnerabilities — I verify them first, then report them."*
 
@@ -25,7 +25,7 @@
 
 - 🔍 **Independent Security Researcher & Bug Bounty Hunter** — hunting since 2024
 - 💰 **$10,000 in total bug bounty rewards** across HackerOne, Bugcrowd, YesWeHack, Intigriti & Meta
-- 🛡️ **25 published CVE credits** (22 credited in CVE records + 3 GHSA-credited) — incl. Ycode (Critical 9.3), Forge (node-forge) ×2 (High 7.4), JupyterLab (High 8.5), Astroid (High 8.4), Portainer (High 8.3) & Apache Airflow
+- 🛡️ **26 published CVE credits** (23 credited in CVE records + 3 GHSA-credited) — incl. Ycode (Critical 9.3), Forge (node-forge) ×2 (High 7.4), JupyterLab (High 8.5), Astroid (High 8.4), Portainer (High 8.3) & Apache Airflow
 - 🏢 **13 reports submitted to Microsoft MSRC** (.NET, Azure & Identity) — every finding locally reproduced before reporting
 - 📱 Specialising in **Web, API & Android (APK) security** — access control, authentication & server-side flaws
 - 🐙 **Open source:** Reported a Microsoft **OpenVMM** issue on GitHub — fix merged with a regression test
@@ -49,7 +49,7 @@
 
 | Platform | Highlight |
 |---|---|
-| **Published CVEs** | **25 CVE credits** (22 in CVE records + 3 GHSA-credited) — Ycode Critical 9.3, Forge ×2 High 7.4, JupyterLab High 8.5, Astroid High 8.4, Portainer High 8.3, Apache Airflow, Apache Answer & more |
+| **Published CVEs** | **26 CVE credits** (23 in CVE records + 3 GHSA-credited) — Ycode Critical 9.3, Forge ×2 High 7.4, JupyterLab High 8.5, Astroid High 8.4, Portainer High 8.3, Apache Airflow, Apache Answer & more |
 | **Meta Bug Bounty** | $550 awarded — resolved report (Admin Removal Exploit) |
 | **HackerOne** | Valid bugs — Meta (2/2), ABB (3/3), Samsung, Adobe, Audible, Napkin AI |
 | **Bugcrowd** | 21 vulnerabilities · 66 points · **Hall of Fame in 5 programs** — Dell, Verisk, Xfinity Home & more |
@@ -59,16 +59,16 @@
 | **Microsoft MSRC** | 13 vulnerability reports across .NET, Azure & Identity |
 
 <details>
-<summary><b>🛡️ 25 Published CVE Credits — click to expand</b></summary>
+<summary><b>🛡️ 26 Published CVE Credits — click to expand</b></summary>
 <br/>
 
-*Verified 30 December 2026. The 22 CVEs below credit me as finder/reporter in the CVE record itself; 3 more are GHSA-credited (listed after).*
+*Verified 31 December 2026. The 23 CVEs below credit me as finder/reporter in the CVE record itself; 3 more are GHSA-credited (listed after).*
 
 - **Apache Airflow** — [CVE-2026-101030](https://www.cve.org/CVERecord?id=CVE-2026-101030)
 - **Apache Answer** — [CVE-2026-137361](https://www.cve.org/CVERecord?id=CVE-2026-137361)
 - **SiYuan ×6** — [CVE-2026-151501](https://www.cve.org/CVERecord?id=CVE-2026-151501) · [CVE-2026-151502](https://www.cve.org/CVERecord?id=CVE-2026-151502) · [CVE-2026-156069](https://www.cve.org/CVERecord?id=CVE-2026-156069) · [CVE-2026-156070](https://www.cve.org/CVERecord?id=CVE-2026-156070) · [CVE-2026-156071](https://www.cve.org/CVERecord?id=CVE-2026-156071) · [CVE-2026-156072](https://www.cve.org/CVERecord?id=CVE-2026-156072)
 - **AzuraCast** — [CVE-2026-151528](https://www.cve.org/CVERecord?id=CVE-2026-151528)
-- **BaaRai ARTEX ×2** — [CVE-2026-151889](https://www.cve.org/CVERecord?id=CVE-2026-151889) · [CVE-2026-151891](https://www.cve.org/CVERecord?id=CVE-2026-151891)
+- **BaaRai ARTEX ×3** — [CVE-2026-151889](https://www.cve.org/CVERecord?id=CVE-2026-151889) · [CVE-2026-151891](https://www.cve.org/CVERecord?id=CVE-2026-151891) · [CVE-2026-162847](https://www.cve.org/CVERecord?id=CVE-2026-162847) (Medium 5.3, SSRF, co-finder, fixed 0.7.2)
 - **rConfig** — [CVE-2026-156021](https://www.cve.org/CVERecord?id=CVE-2026-156021)
 - **Mission Control** (High 7.2) — [CVE-2026-156022](https://www.cve.org/CVERecord?id=CVE-2026-156022)
 - **WWBN AVideo** — [CVE-2026-156053](https://www.cve.org/CVERecord?id=CVE-2026-156053)
